@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f7; 
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+header {
+  padding: 40px;
+  background: linear-gradient(135deg, #3a0ca3, #7209b7); 
+  color: white;
+  text-align: center;
+  overflow: hidden;
+  height: 250px;
+  border-bottom: 4px solid #4cc9f0; 
+}
+
+.portrait {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 20px;
+  border: 3px solid #4cc9f0; 
+}
+
+.tab-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.tab-toggle {
+  background-color: #3a0ca3;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tab-content {
+  display: none;
+  flex-direction: column;
+  background-color: #ff009d;
+  margin-top: 5px;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.tab-content a {
+  background-color: #ffffff;
+  color: white;
+  border: none;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #ff009d;
+
+}
+
+footer {
+  text-align: center;
+  padding: 32px 0;
+  background-color: #eaeaea;
+  color: #333;
+}
+
+.flexbox {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.Para-1,
+.Para-2,
+.Para-3 {
+  background-color: #ffffff;
+  color: #2c2c2c;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #7209b7; 
+}
+
+.Para-1 a,
+.Para-2 a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #4cc9f0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.Para-1 a:hover,
+.Para-2 a:hover {
+  text-decoration: underline;
+}
+
+.logan {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 150px;
+}
+
+.Aboutme {
+  padding: 40px;
+  background: linear-gradient(135deg, #3a0ca3, #7209b7);
+  color: white;
+  text-align: center;
+  overflow: hidden;
+  height: 100px;
+  font-size: 30px;
+}
+
+.flexbox-2 {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.About1,
+.About2 {
+  background-color: #ffffff;
+  color: #2c2c2c;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #f72585; 
+}
+
+.car {
+  max-width: 100%;
+  flex: 1 1 auto;
+  object-fit: contain;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 2px solid #4cc9f0;
+}
