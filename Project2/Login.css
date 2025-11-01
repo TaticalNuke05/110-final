@@ -1,0 +1,101 @@
+/* Body with animated gradient background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #a78bfa, #7c3aed, #6d28d9, #c084fc);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+/* Gradient animation keyframes */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Login container */
+.Flexbox {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 340px;
+  transition: box-shadow 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.Flexbox:hover {
+  box-shadow: 0 12px 32px rgba(124, 58, 237, 0.3);
+}
+
+/* Heading */
+.box {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #5b21b6;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Input fields */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9ff;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #a78bfa;
+  box-shadow: 0 0 8px rgba(167, 139, 250, 0.6);
+}
+
+/* Submit button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: 0 0 12px rgba(124, 58, 237, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(167, 139, 250, 0.8);
+}
+
+/* Toggle link */
+.toggle-text {
+  text-align: center;
+  margin-top: 18px;
+  color: #6b7280;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.toggle-text:hover {
+  color: #7c3aed;
+  text-decoration: underline;
+}
+
+/* Hidden class */
+.hidden {
+  display: none;
+}
